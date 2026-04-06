@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Garamond', serif; /* antique vibe */
+  background: #f4e6d8; /* parchment-like background */
+}
+
+.login-container {
+  min-height: 95vh; /* full screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* breathing room */
+}
+
+.login-card {
+  background: #fff8f0;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 360px;
+  border: 2px solid #cfa978; /* antique border */
+  border-radius: 12px;
+  box-shadow: 5px 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 8px;
+  font-family: 'Georgia', serif;
+  color: #5d3a1a; /* dark brown */
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #8b6f50;
+  font-size: 14px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfa978;
+  border-radius: 5px;
+  outline: none;
+  font-family: 'Garamond', serif;
+  background: #fff3e6;
+}
+
+.input-group input:focus {
+  border-color: #b07a4d;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #cfa978;
+  color: #3f2e1b;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: 'Georgia', serif;
+}
+
+button:hover {
+  background: #b07a4d;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Small screens */
+@media (max-height: 600px) {
+  .login-card {
+    padding: 25px 20px;
+  }
+}
